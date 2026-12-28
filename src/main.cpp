@@ -11,7 +11,7 @@
 
 
 // Inicializacion de la interfaz UART para la consola de usuario (pines PA_2, PA_3 a 115200 baudios)
-static BufferedSerial pc(PA_2, PA_3, 115200);            // UART con el PC: TX=PA_2, RX=PA_3, 9600 bps
+static BufferedSerial pc(PA_2, PA_3, 115200);            // UART con el PC: TX=PA_2, RX=PA_3, 115200 bps
 static CAN can_bus(D15, D14, 250000);                    // Bus CAN: RX=D15, TX=D14, 250 kbps
 
 const int n = 2;                                         // Número de nodo de este CARb (admite 1..6)
